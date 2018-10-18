@@ -1,7 +1,5 @@
 # References
 
-<a href="#ref1">`Click`</a>
-
 1. <a id="ref1"/>Yesavage JA, Brink TL, Rose TL, Lum O, Huang V, Adey M, Leirer VO. Development and validation of a geriatric depression screening scale: a preliminary report. J Psychiatr Res. 1982;17(1):37-49.
 
 1. <a id="ref2"/>Morris JC. The Clinical Dementia Rating (CDR): current version and scoring rules. Neurology. 1993;43(11):2412-4.
