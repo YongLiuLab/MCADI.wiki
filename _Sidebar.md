@@ -5,3 +5,5 @@
 * [QL_W](https://github.com/YongLiuLab/MCADI/wiki/QL_W)
 * [XW_Z](https://github.com/YongLiuLab/MCADI/wiki/XW_Z)
 * [XW_H](https://github.com/YongLiuLab/MCADI/wiki/XW_H)
+
+### [Published Works](https://github.com/YongLiuLab/MCADI/wiki/published)
